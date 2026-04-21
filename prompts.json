@@ -1,0 +1,44 @@
+[
+  {
+    "panel_id": 1,
+    "positive_prompt": "dark surreal noir comic book panel, cinematic rainy alley at night, overflowing metal bins, glowing streetlamp, old iron cauldron bubbling with eerie yellow light, wet cobblestones, dramatic shadows, moody and surreal graphic novel style, cinematic rain, yellow cauldron glow, high contrast, detailed line work",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  },
+  {
+    "panel_id": 2,
+    "positive_prompt": "dark surreal noir comic book character portrait, rainy alley, large intimidating man named Fatso under a streetlamp, holding a steaming yellow drink in a paper cup with lemon wedge, cigarette between fingers, smoke mixing with rain, gritty graphic novel style, cinematic rain, yellow cauldron glow in background, high contrast, moody atmosphere",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  },
+  {
+    "panel_id": 3,
+    "positive_prompt": "dark surreal noir comic panel, rain-soaked alley, desperate young man kneeling looking up at towering figure, focus on a single cigarette held just out of reach, ritualistic tension, eerie yellow cauldron glow, dramatic comic noir, expressive faces, cinematic rain, moody surreal graphic novel style, high contrast shadows",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  },
+  {
+    "panel_id": 4,
+    "positive_prompt": "surreal graphic novel panel, ash falling from cigarette into bubbling iron cauldron, hiss of steam, lightning flash, rain streaks, monstrous suggestion in the steam, initiation ritual atmosphere, dark yellow and blue palette, cinematic rain, yellow cauldron glow, dark surreal noir style, high contrast, moody and detailed",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  },
+  {
+    "panel_id": 5,
+    "positive_prompt": "fantasy horror comic panel, enchanted iron cauldron in rainy alley with glowing face forming in bubbling liquid, ancient gravelly presence speaking, large silhouette of a man beside it, rain and steam, eerie stylish graphic novel art, cinematic rain, yellow cauldron glow, dark surreal noir atmosphere, high contrast, moody",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  },
+  {
+    "panel_id": 6,
+    "positive_prompt": "final comic-book splash panel, cigarette falling into glowing cauldron, huge burst of steam, sinister laughter implied, rainy alley, shocked onlookers, neon yellow reflections in rain puddles, stylish dark surreal noir comic art, cinematic rain, yellow cauldron glow, high contrast, dramatic composition",
+    "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, text, watermark, logo, signature, poorly drawn, out of frame, overexposed, flat lighting",
+    "aspect_ratio": "16:9",
+    "recommended_model": "ByteDance/SDXL-Lightning"
+  }
+]

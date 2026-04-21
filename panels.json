@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "title": "Rain in the Alley",
+    "caption": "A rain-lashed alley at midnight. Bins glisten under a sickly streetlamp while an iron cauldron bubbles beside them.",
+    "dialogue": [
+      {"speaker": "Suck Boy", "text": "Fatso... you said if I came down here, if I proved I was serious..."}
+    ],
+    "image_request": "Dark comic-book panel, cinematic rainy alley at night, overflowing metal bins, glowing streetlamp, old iron cauldron bubbling with eerie yellow light, noir atmosphere, wet cobblestones, dramatic shadows, graphic novel style, moody and surreal"
+  },
+  {
+    "id": 2,
+    "title": "Fatso Under the Lamp",
+    "caption": "Fatso stands beneath the lamp, huge and calm, a steaming yellow brew in hand and a cigarette pinched between two fingers.",
+    "dialogue": [
+      {"speaker": "Fatso", "text": "Serious costs extra down here, Suck Boy. Nothing's free when the cauldron's lit."}
+    ],
+    "image_request": "Comic-book character portrait in a rainy alley, large intimidating man called Fatso under a streetlamp, holding a steaming yellow drink in a paper cup with lemon wedge, cigarette between fingers, smoke mixing with rain, gritty noir graphic novel style"
+  },
+  {
+    "id": 3,
+    "title": "The Offer",
+    "caption": "On his knees in the rain, Suck Boy stares at the cigarette as if it were a relic from another life.",
+    "dialogue": [
+      {"speaker": "Suck Boy", "text": "I'll do anything. Just name your price."},
+      {"speaker": "Fatso", "text": "Last of the pack. End of an era. You want it, you earn the name tonight."}
+    ],
+    "image_request": "Rain-soaked comic panel, desperate young man kneeling in alley looking up at towering figure, focus on a single cigarette held just out of reach, ritualistic tension, cauldron glow, dramatic comic noir, expressive faces"
+  },
+  {
+    "id": 4,
+    "title": "Tradition of the Bin Boys",
+    "caption": "Ash falls into the cauldron. It hisses like a living thing, and thunder answers from above.",
+    "dialogue": [
+      {"speaker": "Fatso", "text": "The alley's got traditions. The cauldron's hungry for tribute."},
+      {"speaker": "Suck Boy", "text": "...Deal."}
+    ],
+    "image_request": "Surreal graphic novel panel, ash falling from cigarette into bubbling iron cauldron, hiss of steam, lightning flash, rain streaks, monstrous suggestion in the steam, initiation ritual atmosphere, dark yellow and blue palette"
+  },
+  {
+    "id": 5,
+    "title": "The Cauldron Speaks",
+    "caption": "The alley goes still. Then the cauldron opens a glowing mouth in the brew and laughs.",
+    "dialogue": [
+      {"speaker": "Cauldron", "text": "Told you he'd fold."},
+      {"speaker": "Fatso", "text": "They always do, old friend."}
+    ],
+    "image_request": "Fantasy horror comic panel, enchanted cauldron in alley with glowing face forming in bubbling liquid, speaking with ancient gravelly presence, big man beside it in silhouette, rain and steam, eerie but stylish graphic novel art"
+  },
+  {
+    "id": 6,
+    "title": "Welcome to the Bin Boys",
+    "caption": "Fatso drops the cigarette into the brew. The alley seems to laugh with the cauldron as Suck Boy watches his initiation vanish in steam.",
+    "dialogue": [
+      {"speaker": "Cauldron", "text": "Welcome to the Bin Boys, Suck Boy. Now... about that tribute."}
+    ],
+    "image_request": "Final comic-book splash panel, cigarette falling into glowing cauldron, huge burst of steam and sinister laughter implied in the alley, initiate watching in shock, neon yellow reflections in rain puddles, stylish dark surreal noir comic art"
+  }
+]
